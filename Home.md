@@ -2,7 +2,7 @@
 
 ### Trabajo Práctico Anual Integrador
 
-> [Entrega 1](https://docs.google.com/document/d/1WzFNEAZRvgg6VJ6eYjah-Ql6PMHX0fTZuhBvtbQIGxI/edit)
+> [Entrega 1](https://docs.google.com/document/d/1s0mrkfGcUcXJduzBrvVDLfj_fNwAhelerPuzlotQB9Y/edit)
 > * Parte I: Puesta a punto del entorno de desarrollo y primera iteración del diseño
 > * Fecha Presentación 07/05/2021
 
